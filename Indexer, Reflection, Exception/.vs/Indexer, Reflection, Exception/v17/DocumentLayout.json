@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\C#\\Indexer, Reflection, Exception\\Indexer, Reflection, Exception\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{789108B1-7458-4129-B5B8-819AF51BCFBA}|Indexer, Reflection, Exception\\Indexer, Reflection, Exception.csproj|c:\\users\\user\\desktop\\c#\\indexer, reflection, exception\\indexer, reflection, exception\\indexer, reflection, exception\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{789108B1-7458-4129-B5B8-819AF51BCFBA}|Indexer, Reflection, Exception\\Indexer, Reflection, Exception.csproj|solutionrelative:indexer, reflection, exception\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{789108B1-7458-4129-B5B8-819AF51BCFBA}|Indexer, Reflection, Exception\\Indexer, Reflection, Exception.csproj|c:\\users\\user\\desktop\\c#\\indexer, reflection, exception\\indexer, reflection, exception\\indexer, reflection, exception\\logincheck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{789108B1-7458-4129-B5B8-819AF51BCFBA}|Indexer, Reflection, Exception\\Indexer, Reflection, Exception.csproj|solutionrelative:indexer, reflection, exception\\logincheck.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{789108B1-7458-4129-B5B8-819AF51BCFBA}|Indexer, Reflection, Exception\\Indexer, Reflection, Exception.csproj|c:\\users\\user\\desktop\\c#\\indexer, reflection, exception\\indexer, reflection, exception\\indexer, reflection, exception\\invalidpasswordexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{789108B1-7458-4129-B5B8-819AF51BCFBA}|Indexer, Reflection, Exception\\Indexer, Reflection, Exception.csproj|solutionrelative:indexer, reflection, exception\\invalidpasswordexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{789108B1-7458-4129-B5B8-819AF51BCFBA}|Indexer, Reflection, Exception\\Indexer, Reflection, Exception.csproj|c:\\users\\user\\desktop\\c#\\indexer, reflection, exception\\indexer, reflection, exception\\indexer, reflection, exception\\exceptions\\notfoundedexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{789108B1-7458-4129-B5B8-819AF51BCFBA}|Indexer, Reflection, Exception\\Indexer, Reflection, Exception.csproj|solutionrelative:indexer, reflection, exception\\exceptions\\notfoundedexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{789108B1-7458-4129-B5B8-819AF51BCFBA}|Indexer, Reflection, Exception\\Indexer, Reflection, Exception.csproj|c:\\users\\user\\desktop\\c#\\indexer, reflection, exception\\indexer, reflection, exception\\indexer, reflection, exception\\usernotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{789108B1-7458-4129-B5B8-819AF51BCFBA}|Indexer, Reflection, Exception\\Indexer, Reflection, Exception.csproj|solutionrelative:indexer, reflection, exception\\usernotfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{789108B1-7458-4129-B5B8-819AF51BCFBA}|Indexer, Reflection, Exception\\Indexer, Reflection, Exception.csproj|c:\\users\\user\\desktop\\c#\\indexer, reflection, exception\\indexer, reflection, exception\\indexer, reflection, exception\\unauthorizedaccessexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{789108B1-7458-4129-B5B8-819AF51BCFBA}|Indexer, Reflection, Exception\\Indexer, Reflection, Exception.csproj|solutionrelative:indexer, reflection, exception\\unauthorizedaccessexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{789108B1-7458-4129-B5B8-819AF51BCFBA}|Indexer, Reflection, Exception\\Indexer, Reflection, Exception.csproj|c:\\users\\user\\desktop\\c#\\indexer, reflection, exception\\indexer, reflection, exception\\indexer, reflection, exception\\exceptions\\divideexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{789108B1-7458-4129-B5B8-819AF51BCFBA}|Indexer, Reflection, Exception\\Indexer, Reflection, Exception.csproj|solutionrelative:indexer, reflection, exception\\exceptions\\divideexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginCheck.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Indexer, Reflection, Exception\\Indexer, Reflection, Exception\\Indexer, Reflection, Exception\\LoginCheck.cs",
+              "RelativeDocumentMoniker": "Indexer, Reflection, Exception\\LoginCheck.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Indexer, Reflection, Exception\\Indexer, Reflection, Exception\\Indexer, Reflection, Exception\\LoginCheck.cs",
+              "RelativeToolTip": "Indexer, Reflection, Exception\\LoginCheck.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T13:23:54.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UnauthorizedAccessException.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Indexer, Reflection, Exception\\Indexer, Reflection, Exception\\Indexer, Reflection, Exception\\UnauthorizedAccessException.cs",
+              "RelativeDocumentMoniker": "Indexer, Reflection, Exception\\UnauthorizedAccessException.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Indexer, Reflection, Exception\\Indexer, Reflection, Exception\\Indexer, Reflection, Exception\\UnauthorizedAccessException.cs",
+              "RelativeToolTip": "Indexer, Reflection, Exception\\UnauthorizedAccessException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T13:09:27.149Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InvalidPasswordException.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Indexer, Reflection, Exception\\Indexer, Reflection, Exception\\Indexer, Reflection, Exception\\InvalidPasswordException.cs",
+              "RelativeDocumentMoniker": "Indexer, Reflection, Exception\\InvalidPasswordException.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Indexer, Reflection, Exception\\Indexer, Reflection, Exception\\Indexer, Reflection, Exception\\InvalidPasswordException.cs",
+              "RelativeToolTip": "Indexer, Reflection, Exception\\InvalidPasswordException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T13:09:10.812Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserNotFoundException.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Indexer, Reflection, Exception\\Indexer, Reflection, Exception\\Indexer, Reflection, Exception\\UserNotFoundException.cs",
+              "RelativeDocumentMoniker": "Indexer, Reflection, Exception\\UserNotFoundException.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Indexer, Reflection, Exception\\Indexer, Reflection, Exception\\Indexer, Reflection, Exception\\UserNotFoundException.cs",
+              "RelativeToolTip": "Indexer, Reflection, Exception\\UserNotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T13:08:34.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NotFoundedException.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Indexer, Reflection, Exception\\Indexer, Reflection, Exception\\Indexer, Reflection, Exception\\Exceptions\\NotFoundedException.cs",
+              "RelativeDocumentMoniker": "Indexer, Reflection, Exception\\Exceptions\\NotFoundedException.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Indexer, Reflection, Exception\\Indexer, Reflection, Exception\\Indexer, Reflection, Exception\\Exceptions\\NotFoundedException.cs",
+              "RelativeToolTip": "Indexer, Reflection, Exception\\Exceptions\\NotFoundedException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T12:58:48.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DivideException.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Indexer, Reflection, Exception\\Indexer, Reflection, Exception\\Indexer, Reflection, Exception\\Exceptions\\DivideException.cs",
+              "RelativeDocumentMoniker": "Indexer, Reflection, Exception\\Exceptions\\DivideException.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Indexer, Reflection, Exception\\Indexer, Reflection, Exception\\Indexer, Reflection, Exception\\Exceptions\\DivideException.cs",
+              "RelativeToolTip": "Indexer, Reflection, Exception\\Exceptions\\DivideException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T12:51:39.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\C#\\Indexer, Reflection, Exception\\Indexer, Reflection, Exception\\Indexer, Reflection, Exception\\Program.cs",
+              "RelativeDocumentMoniker": "Indexer, Reflection, Exception\\Program.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\C#\\Indexer, Reflection, Exception\\Indexer, Reflection, Exception\\Indexer, Reflection, Exception\\Program.cs",
+              "RelativeToolTip": "Indexer, Reflection, Exception\\Program.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAIwEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T12:45:47.474Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

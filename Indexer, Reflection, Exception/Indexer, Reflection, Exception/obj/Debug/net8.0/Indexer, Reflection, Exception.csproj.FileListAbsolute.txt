@@ -1,0 +1,14 @@
+C:\Users\user\Desktop\C#\Indexer, Reflection, Exception\Indexer, Reflection, Exception\Indexer, Reflection, Exception\bin\Debug\net8.0\Indexer, Reflection, Exception.exe
+C:\Users\user\Desktop\C#\Indexer, Reflection, Exception\Indexer, Reflection, Exception\Indexer, Reflection, Exception\bin\Debug\net8.0\Indexer, Reflection, Exception.deps.json
+C:\Users\user\Desktop\C#\Indexer, Reflection, Exception\Indexer, Reflection, Exception\Indexer, Reflection, Exception\bin\Debug\net8.0\Indexer, Reflection, Exception.runtimeconfig.json
+C:\Users\user\Desktop\C#\Indexer, Reflection, Exception\Indexer, Reflection, Exception\Indexer, Reflection, Exception\bin\Debug\net8.0\Indexer, Reflection, Exception.dll
+C:\Users\user\Desktop\C#\Indexer, Reflection, Exception\Indexer, Reflection, Exception\Indexer, Reflection, Exception\bin\Debug\net8.0\Indexer, Reflection, Exception.pdb
+C:\Users\user\Desktop\C#\Indexer, Reflection, Exception\Indexer, Reflection, Exception\Indexer, Reflection, Exception\obj\Debug\net8.0\Indexer, Reflection, Exception.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\C#\Indexer, Reflection, Exception\Indexer, Reflection, Exception\Indexer, Reflection, Exception\obj\Debug\net8.0\Indexer, Reflection, Exception.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\C#\Indexer, Reflection, Exception\Indexer, Reflection, Exception\Indexer, Reflection, Exception\obj\Debug\net8.0\Indexer, Reflection, Exception.AssemblyInfo.cs
+C:\Users\user\Desktop\C#\Indexer, Reflection, Exception\Indexer, Reflection, Exception\Indexer, Reflection, Exception\obj\Debug\net8.0\Indexer, Reflection, Exception.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\C#\Indexer, Reflection, Exception\Indexer, Reflection, Exception\Indexer, Reflection, Exception\obj\Debug\net8.0\Indexer, Reflection, Exception.dll
+C:\Users\user\Desktop\C#\Indexer, Reflection, Exception\Indexer, Reflection, Exception\Indexer, Reflection, Exception\obj\Debug\net8.0\refint\Indexer, Reflection, Exception.dll
+C:\Users\user\Desktop\C#\Indexer, Reflection, Exception\Indexer, Reflection, Exception\Indexer, Reflection, Exception\obj\Debug\net8.0\Indexer, Reflection, Exception.pdb
+C:\Users\user\Desktop\C#\Indexer, Reflection, Exception\Indexer, Reflection, Exception\Indexer, Reflection, Exception\obj\Debug\net8.0\Indexer, Reflection, Exception.genruntimeconfig.cache
+C:\Users\user\Desktop\C#\Indexer, Reflection, Exception\Indexer, Reflection, Exception\Indexer, Reflection, Exception\obj\Debug\net8.0\ref\Indexer, Reflection, Exception.dll
